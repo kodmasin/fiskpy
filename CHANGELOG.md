@@ -1,5 +1,10 @@
 # Changelog
 
+# Version 0.8.3
+
+- Added field 'OibPrimateljaRacuna' to class Racun
+- Support for sending company OIB in B2B transactions
+
 ## Version 0.8.2
 
 - Update setup.py (dependencies, classifiers)
